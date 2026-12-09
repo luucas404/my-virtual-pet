@@ -469,7 +469,7 @@ botaoBrincar.addEventListener("click", function() {
 
 function passarTempo(){
 
-    fome += 1;
+    fome += 5;
 
     if(dormindo === false){
         felicidade -= 1;
@@ -544,7 +544,7 @@ function carregarJogo() {
             const minutosFora = Math.floor(tempoFora / 60000);
 
             energia += ciclosSono * 10;
-            fome += minutosFora;
+            fome += minutosFora * 5;
         } 
         else {
             const minutosFora = Math.floor(tempoFora / 60000);
