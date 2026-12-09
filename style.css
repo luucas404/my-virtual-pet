@@ -50,10 +50,23 @@ h2{
   justify-content: center;
   align-items: center;
   box-shadow: 0 0 25px rgba(53, 168, 216, 0.35);
+  position: relative;
+}
+#comida-animacao{
+  position: absolute;
+  font-size: 30px;
+  top: 100px;
+  right: 50px;
 }
 #rosto{
   font-size: 60px;
   color: #10243a;
+  display: inline-block;
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+#rosto.mudando{
+  transform: cale(0.3);
+  opacity: 1;
 }
 #status div{
   margin: 15px auto;
@@ -117,4 +130,4 @@ footer{
   #corpo{
     max-width: 100%;
   }
-}  
+}
