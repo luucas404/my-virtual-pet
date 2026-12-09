@@ -171,6 +171,8 @@ function alterarSono(){
     }
 }
 
+botaoDormir.addEventListener("click", alterarSono);
+
 function darCarinho(){
     if(dormindo === true){
         return;
@@ -207,8 +209,6 @@ function darCarinho(){
 
     mudarRosto("≧ᴗ≦");
 }
-
-botaoDormir.addEventListener("click", alterarSono);
 
 botaoComida.addEventListener("click", function() {
     if (fome > 0 && dormindo === false){
@@ -279,47 +279,6 @@ document.addEventListener("pointercancel", pararCarinho);
 //MINI-JOGO
 
 //SALVAMENTO
-
-//INICIAR
-
-atualizarTudo();
-    temporizadorCarinho = setTimeout(function(){
-        if(carinhoAtivo === false && dormindo === false){
-            mudarRosto("•ᴗ•");
-
-            setTimeout(function(){
-                atualizarRosto();
-            }, 1000);
-        }
-    }, 1200);
-}
-
-corpo.addEventListener("pointerenter", function(event){
-    if(event.pointerType === "mouse"){
-        iniciarCarinho();
-    }
-});
-
-corpo.addEventListener("pointerleave", function(event){
-    if(event.pointerType === "mouse"){
-        pararCarinho();
-    }
-});
-
-corpo.addEventListener("pointerdown", iniciarCarinho);
-
-document.addEventListener("pointerup", pararCarinho);
-document.addEventListener("pointercancel", pararCarinho);
-
-//INTERAÇÃO
-
-//MINI-JOGO
-
-//SALVAMENTO
-
-//INICIAR
-
-atualizarTudo();
 
 //INICIAR
 
