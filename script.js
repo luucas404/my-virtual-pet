@@ -171,8 +171,6 @@ function alterarSono(){
     }
 }
 
-botaoDormir.addEventListener("click", alterarSono);
-
 function darCarinho(){
     if(dormindo === true){
         return;
@@ -222,6 +220,8 @@ botaoComida.addEventListener("click", function() {
 
     }
 });
+
+botaoDormir.addEventListener("click", alterarSono);
 
 function iniciarCarinho(event){
     if(dormindo === true || carinhoAtivo === true){
