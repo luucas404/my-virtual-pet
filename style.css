@@ -69,7 +69,7 @@ h2{
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 #rosto.mudando{
-  transform: scale(0.3);
+  transform: scale(1);
   opacity: 1;
 }
 #status div{
