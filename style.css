@@ -66,10 +66,10 @@ h2{
   font-size: 60px;
   color: #10243a;
   display: inline-block;
-  transition: transform 0.25s ease, opacity 0.25s ease;
+  transition: transform 0.5s ease, opacity 0.5s ease;
 }
 #rosto.mudando{
-  transform: cale(0.2);
+  transform: scale(0.1);
   opacity: 1;
 }
 #status div{
