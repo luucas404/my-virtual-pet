@@ -51,6 +51,10 @@ h2{
   align-items: center;
   box-shadow: 0 0 25px rgba(53, 168, 216, 0.35);
   position: relative;
+  transition: background-color 1.5s ease;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
 }
 #comida-animacao{
   position: absolute;
