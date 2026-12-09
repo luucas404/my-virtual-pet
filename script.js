@@ -265,6 +265,47 @@ corpo.addEventListener("pointerleave", function(event){
     }
 });
 
+corpo.addEventListener("pointerdown", function(event){
+    if(event.pointerType === "touch"){
+        iniciarCarinho(event);
+    }
+});
+
+document.addEventListener("pointerup", pararCarinho);
+document.addEventListener("pointercancel", pararCarinho);
+
+//INTERAÇÃO
+
+//MINI-JOGO
+
+//SALVAMENTO
+
+//INICIAR
+
+atualizarTudo();
+    temporizadorCarinho = setTimeout(function(){
+        if(carinhoAtivo === false && dormindo === false){
+            mudarRosto("•ᴗ•");
+
+            setTimeout(function(){
+                atualizarRosto();
+            }, 1000);
+        }
+    }, 1200);
+}
+
+corpo.addEventListener("pointerenter", function(event){
+    if(event.pointerType === "mouse"){
+        iniciarCarinho();
+    }
+});
+
+corpo.addEventListener("pointerleave", function(event){
+    if(event.pointerType === "mouse"){
+        pararCarinho();
+    }
+});
+
 corpo.addEventListener("pointerdown", iniciarCarinho);
 
 document.addEventListener("pointerup", pararCarinho);
