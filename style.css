@@ -52,7 +52,7 @@ h2{
   box-shadow: 0 0 25px rgba(53, 168, 216, 0.35);
   position: relative;
   transition: background-color 1.5s ease;
-  touch-action: none;
+  touch-action: manipulation;
   user-select: none;
   cursor: grab;
 }
@@ -69,7 +69,7 @@ h2{
   transition: transform 0.25s ease, opacity 0.25s ease;
 }
 #rosto.mudando{
-  transform: cale(0.3);
+  transform: scale(0.3);
   opacity: 1;
 }
 #status div{
@@ -131,6 +131,10 @@ footer{
     flex: 1 1 100px;
     padding: 12px;
   }
+  #corpo{
+    max-width: 100%;
+  }
+}
   #corpo{
     max-width: 100%;
   }
