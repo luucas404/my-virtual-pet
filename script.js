@@ -221,7 +221,10 @@ botaoComida.addEventListener("click", function() {
     }
 });
 
-botaoDormir.addEventListener("click", alterarSono);
+botaoDormir.addEventListener("click", function(){
+    alert("O botão Dormir foi acionado!");
+    alterarSono();
+});
 
 function iniciarCarinho(event){
     if(dormindo === true || carinhoAtivo === true){
